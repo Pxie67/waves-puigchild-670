@@ -62,3 +62,4 @@ Adopt one habit from day one: match the output level before you judge anything. 
 Waves Puigchild 670 is a product of Waves Audio Ltd. Fairchild is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by Waves Audio.
 
 <!-- m:2872e64bcf -->
+
